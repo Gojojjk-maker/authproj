@@ -1,0 +1,30 @@
+:root{
+  --bg:#f5f7ff;
+  --card:#ffffff;
+  --violet-500:#6d28d9;
+  --blue-500:#2563eb;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;background:var(--bg);color:#07102a}
+.page{max-width:980px;margin:28px auto;padding:18px}
+.header{display:flex;align-items:baseline;gap:18px}
+.header h1{margin:0;font-size:28px;background:linear-gradient(90deg,var(--violet-500),var(--blue-500));-webkit-background-clip:text;color:transparent}
+.tag{color:var(--muted);margin:0}
+.card{display:flex;gap:28px;margin-top:18px;background:var(--card);padding:22px;border-radius:12px;box-shadow:0 8px 30px rgba(16,24,40,0.06);align-items:flex-start}
+.left{flex:1}
+.right{width:260px}
+h2{margin:0 0 12px 0}
+.form label{display:block;font-size:13px;color:var(--muted);margin:8px 0 6px}
+.form input{width:100%;padding:12px;border-radius:10px;border:1px solid #e6e9f2;background:#fbfdff;transition:box-shadow .18s,transform .12s}
+.form input:focus{outline:none;box-shadow:0 12px 30px rgba(37,99,235,0.08);transform:translateY(-2px)}
+.actions{margin-top:14px;display:flex;gap:12px;align-items:center}
+.btn{padding:10px 14px;border-radius:10px;border:none;background:var(--violet-500);color:#fff;font-weight:600;cursor:pointer;box-shadow:0 10px 30px rgba(99,102,241,0.08);text-decoration:none}
+.btn.secondary{background:transparent;color:var(--violet-500);border:1px solid rgba(109,40,217,0.12)}
+.muted{color:var(--muted);margin-top:12px}
+.small{font-size:13px}
+.status{font-weight:600;margin-bottom:8px}
+
+/* subtle entrance */
+.card{animation:cardIn .42s cubic-bezier(.22,.9,.34,1) both}
+@keyframes cardIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
